@@ -18,5 +18,3 @@ write anything between the question marks
 print (12, 34) # non named arguments
 print (12, 34, sep="-", end='#\n') 
 print (12, 34, sep=";") 
-
-
