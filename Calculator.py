@@ -42,3 +42,7 @@ while True:
             num1 = float(input("Enter the exponent: "))
             num2 = float(input("Enter the power "))
             print (f"Result: {num1**num2:.2f} ")
+        case 6:
+            print("Exiting...")
+            break
+        
